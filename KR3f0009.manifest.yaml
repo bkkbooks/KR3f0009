@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR3f0009/v1
+canonical_location: https://kanripo.org/bkk/KR3f0009/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 乾坤體義
+  date: '2015-08-24 23:09:22.885035'
+  source:
+    repository: kanripo
+    path: KR3f0009
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0009_000.yaml, hash: 'sha256:1917aabd09c0246c94851a2f5a8d15294e9df1b0a03ef576c7f14b5d1c7ef2e3'}
+  - {seq: 1, filename: KR3f0009_001.yaml, hash: 'sha256:26df7c2b1989a6477362f1c90c695d34b42f5943c9a14e639aed5d0c94f7fdcf'}
+  - {seq: 2, filename: KR3f0009_002.yaml, hash: 'sha256:c76d81e97abf6bafe2e22931c4d36f669ba277c6c89854846e63ff3159d20ba2'}
+  - {seq: 3, filename: KR3f0009_003.yaml, hash: 'sha256:0fc53fae9fc24d0212e504ffed66535790a0bbb83f38c4eb6ace1b09f22b4edf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0009_000.markers.yaml, hash: 'sha256:7576d02286ff71c0c6d08177d9ddb7a95813fa1c90c3d7f68baff0f85ae9fed9'}
+  - {seq: 1, role: markers, filename: assets/KR3f0009_001.markers.yaml, hash: 'sha256:3414947beda16196f6e589b78603a33c3273db2e910dcb73242aa26a05745bb0'}
+  - {seq: 2, role: markers, filename: assets/KR3f0009_002.markers.yaml, hash: 'sha256:55d98f5e6228701855aeef9a1aa87d78d4922d445a36c90ec496d3158691434b'}
+  - {seq: 3, role: markers, filename: assets/KR3f0009_003.markers.yaml, hash: 'sha256:fdb7c6414e2f4658d8ad6f0f84320ce701b691f63a3d088ad4dc2a3ad373e429'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0009_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 340
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0009_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 5751
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3f0009_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 3647
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3f0009_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 8730
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:468655eaa69a7a2e45c7361bf7449acca1458ae21aef7106452b4e1de6bd8921
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3f0009/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部六
+  hash: sha256:e521b19b98c66f823ee87bbea51ca642449b8543c55a824c23637d49bb62d81e
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3f0009_WYG_000-1a, image: WYG0787/WYG0787-0755a.png}
+body:
+  text: 乾坤體義天文算法類一推步之屬提要臣等謹案乾坤體義三卷明利瑪竇撰利瑪竇西洋人萬厯中航海至廣東是為西法入中國之始利瑪竇兼通中西之文故凡所著書皆華字華語不煩再譯是書上中卷皆言天象以人居寒暖為五帶日月星天為九重以水火土氣為四大元行以日月地影三者定薄蝕至於恆星七曜與地各有倍數日月出入各有映蒙多發前人所未發其多方罕譬亦皆委曲詳明下卷皆言算術以邊線面積平圜撱圜互相容較補古方田之所未及為今線面體之造端雖篇帙無多而其言皆驗諸實測其法皆具得變通所謂詞簡而義賅者我朝御製數理精藴多因其說而推闡之當明季厯法乖舛之餘鄭世子載堉邢雲路諸人皆力斥其非而所學未足以相勝自徐光啓等改用新法乃漸由疏入密至本朝而益為研究始盡精微則是書固亦大輅之椎輪矣乾隆四十六年九月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:5b891db18d5fa5068e623b545683a59acb6fe97c537d9c428bab1867a83d6767
+metadata:
+  title: 乾坤體義
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:09:22.885035'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR3f0009/KR3f0009_000.txt
+hash: sha256:1917aabd09c0246c94851a2f5a8d15294e9df1b0a03ef576c7f14b5d1c7ef2e3
